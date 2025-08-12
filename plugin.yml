@@ -1,0 +1,10 @@
+name: DiamondBid
+main: ru.velvyntox.diamondbid.DiamondBidPlugin
+version: 1.0
+api-version: 1.21
+author: Velvyntox
+depend: [Vault]
+commands:
+  ah:
+    description: Открыть GUI аукциона, или /ah sell <цена>, /ah search <название>
+    usage: /ah [sell|search]
